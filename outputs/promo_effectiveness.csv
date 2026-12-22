@@ -1,0 +1,3 @@
+promo_flag,orders,units,units_per_line,net_revenue,avg_net_price,margin_pct
+Promoted,7807,18069,1.859,1239235.34,68.55,29.82
+Not promoted,33631,67881,1.433,5963187.52,87.59,44.96

@@ -1,0 +1,52 @@
+[
+  {
+    "check": "fact_not_empty",
+    "failures": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "no_null_keys",
+    "failures": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "no_duplicate_order_product",
+    "failures": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "positive_quantity_and_price",
+    "failures": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "discount_pct_in_range",
+    "failures": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "orphan_product",
+    "failures": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "orphan_customer",
+    "failures": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "orphan_date",
+    "failures": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "promoted_rows_have_promotion",
+    "failures": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "revenue_reconciles",
+    "failures": 0,
+    "status": "PASS"
+  }
+]
